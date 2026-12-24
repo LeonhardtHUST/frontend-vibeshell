@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "A local development workbench for browser context, coding agents and MCP collaboration",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN NOTICE-LyPL.md",
   "author": "LeonhardtHUST",
   "repository": {
     "type": "git",
@@ -18,6 +18,8 @@
     "dev-shell": "dist/server/cli.js"
   },
   "files": [
+    "LICENSE-LyPL.md",
+    "NOTICE-LyPL.md",
     "dist",
     "LICENSE",
     "THIRD_PARTY_NOTICES.md",
