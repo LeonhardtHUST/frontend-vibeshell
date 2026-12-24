@@ -138,3 +138,7 @@ pnpm run smoke:agents
 [React Grab](https://github.com/aidenybai/react-grab)、[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)、
 [OpenChamber](https://github.com/openchamber/openchamber)、[Agentation](https://github.com/benjitaylor/agentation)
 用于方案比较；本次未复制这些项目的代码或引入其运行依赖。
+
+## 自有改动的许可
+
+LeonhardtHUST 自有的新增或修改部分采用 [LyPL-NA v1](LICENSE-LyPL.md)，具体范围见 [NOTICE-LyPL.md](NOTICE-LyPL.md)。从 Unitary UI 提取的原始材料继续适用其 [MIT 许可证](LICENSE)，保留原署名和第三方许可。
